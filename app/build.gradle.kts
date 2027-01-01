@@ -1,4 +1,5 @@
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import org.gradle.api.tasks.Exec
 
 plugins {
   alias(libs.plugins.android.application)
@@ -38,6 +39,28 @@ android {
       keyAlias = "androiddebugkey"
       keyPassword = "android"
     }
+  }
+
+  val debugKeystore = file("${rootDir}/debug.keystore")
+  val generateDebugKeystore = tasks.register<Exec>("generateDebugKeystore") {
+    onlyIf { !debugKeystore.exists() }
+    doFirst { debugKeystore.parentFile.mkdirs() }
+    commandLine(
+      "keytool",
+      "-genkeypair",
+      "-v",
+      "-keystore", debugKeystore.absolutePath,
+      "-storepass", "android",
+      "-keypass", "android",
+      "-alias", "androiddebugkey",
+      "-keyalg", "RSA",
+      "-keysize", "2048",
+      "-validity", "10000",
+      "-dname", "CN=Android Debug,O=Android,C=US"
+    )
+  }
+  tasks.matching { it.name == "validateSigningDebug" }.configureEach {
+    dependsOn(generateDebugKeystore)
   }
 
   buildTypes {
