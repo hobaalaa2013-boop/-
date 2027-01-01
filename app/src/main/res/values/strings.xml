@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">صدقة جارية</string>
+    <string name="app_subtitle">على روح المرحوم بإذن الله</string>
+    <string name="deceased_name">عبدالوهاب عبدالهادي العيسوي</string>
+    <string name="hero_dua_short">اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ</string>
+    <string name="hero_banner_cd">زخرفة معمارية إسلامية خضراء وذهبية مع فانوس مضيء</string>
+    <string name="charity_banner_cd">زخرفة غصن زيتون وتموجات ماء ذهبية على خلفية خضراء داكنة</string>
+    <string name="splash_icon_cd">شعار تطبيق صدقة جارية</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_duas">الأدعية</string>
+    <string name="nav_tasbih">السبحة</string>
+    <string name="nav_charity">أعمال الخير</string>
+
+    <!-- Home -->
+    <string name="section_quick_actions">أبواب الخير</string>
+    <string name="action_quran_title">المصحف الشريف</string>
+    <string name="action_quran_subtitle">اقرأ القرآن الكريم عبر Quran.com</string>
+    <string name="action_duas_title">أدعية وأذكار</string>
+    <string name="action_duas_subtitle">أدعية للمتوفى وأذكار مأثورة</string>
+    <string name="action_tasbih_title">السبحة الإلكترونية</string>
+    <string name="action_tasbih_subtitle">اذكر الله وأهدِ الثواب</string>
+    <string name="action_charity_title">أفكار الصدقة الجارية</string>
+    <string name="action_charity_subtitle">مقترحات لأعمال الخير المستمر</string>
+    <string name="action_share_app">مشاركة التطبيق</string>
+    <string name="action_share_app_subtitle">انشر الخير ليصل الدعاء</string>
+
+    <string name="stats_total_tasbih">مجموع التسبيحات</string>
+    <string name="stats_completed_duas">أدعية مكتملة اليوم</string>
+    <string name="stats_saved_ideas">أفكار محفوظة</string>
+
+    <!-- Hadith Card -->
+    <string name="hadith_label">حديث نبوي شريف</string>
+    <string name="hadith_text">إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ</string>
+    <string name="hadith_source">رواه مسلم — رقم 1631</string>
+    <string name="hadith_open_source">مصدر الحديث</string>
+    <string name="hadith_share">مشاركة الحديث</string>
+
+    <!-- Disclaimer -->
+    <string name="disclaimer_title">تنويه هام</string>
+    <string name="disclaimer_body">لا يجمع هذا التطبيق أي تبرعات ولا يعرض روابط دفع مالية. يُرجى التحقق دائماً من موثوقية أي جهة خيرية رسمية قبل التبرع لها.</string>
+
+    <!-- Duas -->
+    <string name="duas_screen_title">الأدعية والأذكار</string>
+    <string name="duas_screen_subtitle">اللهم تقبّل الدعاء واجعله نوراً في قبره</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_deceased">للمتوفى</string>
+    <string name="filter_morning_evening">أذكار مأثورة</string>
+    <string name="filter_istighfar">استغفار وتهليل</string>
+    <string name="dua_repeat_progress">%1$d / %2$d</string>
+    <string name="dua_completed">تم بحمد الله</string>
+    <string name="dua_tap_to_count">اضغط للعد</string>
+    <string name="dua_copy_cd">نسخ الدعاء</string>
+    <string name="dua_share_cd">مشاركة الدعاء</string>
+    <string name="dua_reset_cd">إعادة عداد الدعاء</string>
+    <string name="dua_copied_toast">تم نسخ الدعاء إلى الحافظة</string>
+    <string name="reset_all_duas">إعادة ضبط اليوم</string>
+
+    <!-- Tasbih -->
+    <string name="tasbih_screen_title">السبحة الإلكترونية</string>
+    <string name="tasbih_intention">اللهم اجعل ثواب هذا الذكر في ميزان حسنات عبدالوهاب عبدالهادي العيسوي</string>
+    <string name="tasbih_target_label">الهدف:</string>
+    <string name="tasbih_target_open">مفتوح</string>
+    <string name="tasbih_round_label">الجولات</string>
+    <string name="tasbih_total_label">الإجمالي الكلي</string>
+    <string name="tasbih_tap_hint">اضغط في أي مكان داخل الحلقة للتسبيح</string>
+    <string name="tasbih_reset">تصفير</string>
+    <string name="tasbih_reset_dialog_title">تصفير عداد السبحة؟</string>
+    <string name="tasbih_reset_dialog_body">هل ترغب في تصفير العداد الحالي للجولة؟ سيبقى الإجمالي الكلي محفوظاً.</string>
+    <string name="tasbih_reset_confirm">تصفير الجولة</string>
+    <string name="tasbih_reset_all_confirm">تصفير الكل</string>
+    <string name="tasbih_cancel">إلغاء</string>
+    <string name="tasbih_haptics_on">الاهتزاز مفعّل</string>
+    <string name="tasbih_haptics_off">الاهتزاز متوقف</string>
+    <string name="tasbih_target_reached">أتممت الدورة — تقبّل الله منك</string>
+
+    <!-- Charity Ideas -->
+    <string name="charity_screen_title">أفكار أعمال الخير</string>
+    <string name="charity_screen_subtitle">مقترحات يسيرة ومباركة للصدقة الجارية</string>
+    <string name="charity_bookmark_add">حفظ الفكرة</string>
+    <string name="charity_bookmark_saved">محفوظة بالنية</string>
+    <string name="charity_share_cd">مشاركة الفكرة</string>
+    <string name="charity_resources_title">روابط نافعة</string>
+    <string name="charity_quran_link">تصفّح المصحف عبر Quran.com</string>
+    <string name="charity_hadith_link">قراءة الحديث من مصدر موثوق</string>
+
+    <!-- Sharing & Errors -->
+    <string name="share_chooser_title">مشاركة عبر</string>
+    <string name="share_app_message">صدقة جارية على روح المرحوم بإذن الله: عبدالوهاب عبدالهادي العيسوي.\n\nاللهم اغفر له وارحمه وعافه واعف عنه وأكرم نزله ووسع مدخله، واجعل قبره روضة من رياض الجنة.\n\nنسألكم الدعاء له بالرحمة والمغفرة، وقراءة القرآن الكريم:\nhttps://quran.com</string>
+    <string name="open_link_error">تعذّر فتح الرابط على هذا الجهاز</string>
+    <string name="quran_url">https://quran.com</string>
+    <string name="hadith_source_url">https://sunnah.com/muslim:1631</string>
+    <string name="close_cd">إغلاق</string>
+</resources>
